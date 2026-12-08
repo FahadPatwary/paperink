@@ -12,6 +12,18 @@ A fast, pen-first PDF reader, editor and notebook. It works fully on your own PC
 
 ---
 
+<div align="center">
+
+<img src="docs/images/home.png" alt="PaperInk home screen with your library" width="820">
+
+<img src="docs/images/notebook.png" alt="A notebook page with glitter ink, highlighter and shapes" width="820">
+
+<img src="docs/images/colors.png" alt="Colour, glitter and gradient ink picker" width="260">
+
+</div>
+
+---
+
 ## What you can do
 
 ### Write and mark up
@@ -55,3 +67,7 @@ PaperInk never uploads your documents or handwriting itself. Files stay in your 
 Made by **Fahad Patwary**, a software engineer in Dhaka, Bangladesh. [fahadpatwary.com](https://fahadpatwary.com)
 
 PaperInk is built with WPF (ink), PDFium (rendering), PdfPig (text analysis) and PDFsharp (writing PDFs).
+
+## License
+
+Copyright (c) 2026 Fahad Patwary. **All Rights Reserved.** See [LICENSE](LICENSE).
