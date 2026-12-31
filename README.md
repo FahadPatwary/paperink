@@ -161,6 +161,8 @@ languages installed in Windows.
 
 </details>
 
+Made by [Alekkho](https://alekkho.com/)
+
 ## License
 
 Copyright © 2026 Fahad Patwary. All rights reserved. See [LICENSE](LICENSE).
