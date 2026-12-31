@@ -13,7 +13,7 @@ PaperInk works fully on your own PC: your documents and handwriting are never up
 ![.NET 10](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet)
 ![Works offline](https://img.shields.io/badge/works-offline-16A34A)
 
-[**Download**](https://github.com/FahadPatwary/paperink/releases/latest) · [What's new](#whats-new-in-120) · [Features](#features) · [Shortcuts](#keyboard-shortcuts)
+[**Download**](https://github.com/FahadPatwary/paperink/releases/latest) · [What's new](#whats-new-in-124) · [Features](#features) · [Shortcuts](#keyboard-shortcuts)
 
 <img src="docs/images/find-replace.jpg" alt="PaperInk with a lecture PDF open, the Find & Replace bar replacing Professor Lee with Dr. Rivera" width="900">
 
@@ -32,14 +32,18 @@ PaperInk checks for updates by itself and offers each new version once. You can 
 
 > The installer isn't code-signed yet, so Windows SmartScreen may say "Unknown publisher". Choose **More info > Run anyway**.
 
-## What's new in 1.2.0
+## What's new in 1.2.4
 
-- **Find & Replace** (Ctrl+H). Change words across a whole PDF, in the PDF's own font.
-- **Contents and bookmarks.** The PDF's table of contents is in the sidebar. Bookmarks you add are saved into the file.
-- **Print** (Ctrl+P). A print window with a preview, page ranges, several pages per sheet, and background printing.
-- **A cleaner look.** Questions appear on themed cards with clear buttons. The find bar is easier to read, and you can type a page number in the status bar.
+- **PaperInk is a product of Alekkho.** The Made by card in Settings › About now ends with the Alekkho logo, linking to [alekkho.com](https://alekkho.com/).
 
-[All releases and notes →](https://github.com/FahadPatwary/paperink/releases)
+Also new since 1.2.0 (in 1.2.2):
+
+- **Shapes bar.** Pick a shape at the bottom of the window and drag it onto the page: lines, arrows, boxes, circles, stars, speech bubbles, ticks, crosses and numbered badges. The **style** button sets hand-drawn or clean lines, dashes and fill. Alt-drag makes a copy.
+- **Find anything with Ctrl+K.** Type what you want ("rotate", "lined paper", "go to 12", "dark") and press Enter. It covers every command, your open tabs and your recent files.
+- **Document icons.** Every tab and library card shows what it is (PDF, notebook, Word or PowerPoint), and you can give any document its own picture and colour.
+- **A more polished look.** A soft Windows 11 tint behind the title bar, a pen tray with live samples, an optional pointer that shows the pen at its real size and colour, and smoother menus.
+
+[Download the latest version →](https://github.com/FahadPatwary/paperink/releases/latest)
 
 ## Features
 
@@ -65,7 +69,7 @@ PaperInk checks for updates by itself and offers each new version once. You can 
 ### ✍️ Write and draw
 - **Six pen types:** fountain, ballpoint, pencil, brush, marker and calligraphy. Each one remembers its colour, size and feel: opacity, stabilization, pressure, tapered ends and nib shape.
 - **Highlighter that snaps to text.** Swipe over printed words and the highlight lines up neatly, line by line.
-- **Shapes tidy themselves.** Draw a rough box, circle or arrow and it straightens. The **lasso** moves, resizes, recolours, copies and pastes anything.
+- **Shapes.** Place them from the shapes bar (press **S**), or draw a rough box, circle or arrow and it straightens. The **lasso** moves, resizes, recolours, copies and pastes anything.
 - **Favorite pens:** one-click presets, picked with keys **1–9**.
 - **Pen only and palm rejection.** The pen writes while fingers scroll and zoom, and a resting hand is ignored.
 - **Turn the page** like real paper while you write (Alt + scroll). Works with **Wacom, XP-Pen, Huion and Surface** pens, including pressure and the eraser end.
@@ -117,7 +121,8 @@ file in PaperInk and everything you added can still be edited.
 | Ctrl+E | Extract pages | Ctrl+P | Print |
 | Ctrl+D | Bookmark this page | F2 / Del (in Contents) | Rename / delete a bookmark |
 | Ctrl+\\ | Split view | Alt + scroll | Turn the page |
-| F11 | Full screen | F1 | All shortcuts |
+| Ctrl+K | Find any command | F1 | All shortcuts |
+| F11 | Full screen | | |
 
 Tip: hold **Shift** while dropping a PDF to insert its pages into the current document instead of opening a new tab.
 
